@@ -1,0 +1,6 @@
+{
+  "name": "Service Mitra",
+  "description": "Connect with nearby professional electricians, plumbers, AC repair, hair salons, and more in Surat, Ahmedabad, and Vadodara. Includes smart AI costing, auto-quotations, and instant bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
